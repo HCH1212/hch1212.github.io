@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>giftiaのblog</title><link>https://hch1212.github.io/</link><description>Recent content on giftiaのblog</description><generator>Hugo</generator><language>zh-CN</language><lastBuildDate>Tue, 24 Nov 2026 15:49:31 +0800</lastBuildDate><atom:link href="https://hch1212.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>Agent合集</title><link>https://hch1212.github.io/posts/2026/09/agent%E5%90%88%E9%9B%86/</link><pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate><guid>https://hch1212.github.io/posts/2026/09/agent%E5%90%88%E9%9B%86/</guid><description>&lt;h2 id="如何设计一个-agent"&gt;如何设计一个 agent&lt;/h2&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>giftiaのblog</title><link>https://hch1212.github.io/</link><description>Recent content on giftiaのblog</description><generator>Hugo</generator><language>zh-CN</language><lastBuildDate>Tue, 01 Dec 2026 15:07:27 +0800</lastBuildDate><atom:link href="https://hch1212.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>Agent合集</title><link>https://hch1212.github.io/posts/2026/09/agent%E5%90%88%E9%9B%86/</link><pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate><guid>https://hch1212.github.io/posts/2026/09/agent%E5%90%88%E9%9B%86/</guid><description>&lt;h2 id="如何设计一个-agent"&gt;如何设计一个 agent&lt;/h2&gt;
 &lt;ul&gt;
 &lt;li&gt;决策核心：ReAct / Plan-and-Execute&lt;/li&gt;
 &lt;li&gt;知识：RAG&lt;/li&gt;
@@ -7161,12 +7161,6 @@ git fetch origin # 从远程获取最新代码
 .loves-category details[open] &gt; summary::before {
  transform: rotate(90deg);
 }
-.loves-category .count {
- font-weight: 400;
- color: #9ca3af;
- margin-left: 6px;
- font-size: 0.9em;
-}
 .loves-category .list {
  padding: 8px 16px 12px 16px;
 }
@@ -7179,8 +7173,8 @@ git fetch origin # 从远程获取最新代码
 }
 &lt;/style&gt;
 &lt;div class="loves-category"&gt;
-&lt;details open&gt;
-&lt;summary&gt;anime &lt;span class="count"&gt;(59)&lt;/span&gt;&lt;/summary&gt;
+&lt;details&gt;
+&lt;summary&gt;anime&lt;/summary&gt;
 &lt;div class="list"&gt;
 &lt;ul&gt;
 &lt;li&gt;可塑性记忆（最喜欢艾拉了！）&lt;/li&gt;
@@ -7211,7 +7205,7 @@ git fetch origin # 从远程获取最新代码
 &lt;li&gt;间谍过家家&lt;/li&gt;
 &lt;li&gt;刀剑神域&lt;/li&gt;
 &lt;li&gt;好想告诉你&lt;/li&gt;
-&lt;li&gt;人行电脑天使心&lt;/li&gt;
+&lt;li&gt;人形电脑天使心&lt;/li&gt;
 &lt;li&gt;孤独摇滚&lt;/li&gt;
 &lt;li&gt;火影忍者&lt;/li&gt;
 &lt;li&gt;国家队&lt;/li&gt;
@@ -7225,7 +7219,7 @@ git fetch origin # 从远程获取最新代码
 &lt;li&gt;未来日记&lt;/li&gt;
 &lt;li&gt;eva&lt;/li&gt;
 &lt;li&gt;游戏人生&lt;/li&gt;
-&lt;li&gt;为美好的世界向上祝福&lt;/li&gt;
+&lt;li&gt;为美好的世界献上祝福&lt;/li&gt;
 &lt;li&gt;凉宫春日&lt;/li&gt;
 &lt;li&gt;魔法少女小圆&lt;/li&gt;
 &lt;li&gt;死亡笔记&lt;/li&gt;
@@ -7253,7 +7247,7 @@ git fetch origin # 从远程获取最新代码
 &lt;/div&gt;
 &lt;/details&gt;
 &lt;details&gt;
-&lt;summary&gt;anime movie &lt;span class="count"&gt;(16)&lt;/span&gt;&lt;/summary&gt;
+&lt;summary&gt;anime movie&lt;/summary&gt;
 &lt;div class="list"&gt;
 &lt;ul&gt;
 &lt;li&gt;天气之子&lt;/li&gt;
@@ -7277,10 +7271,9 @@ git fetch origin # 从远程获取最新代码
 &lt;/div&gt;
 &lt;/details&gt;
 &lt;details&gt;
-&lt;summary&gt;cn anime &lt;span class="count"&gt;(5)&lt;/span&gt;&lt;/summary&gt;
+&lt;summary&gt;cn anime&lt;/summary&gt;
 &lt;div class="list"&gt;
 &lt;ul&gt;
-&lt;li&gt;龙族&lt;/li&gt;
 &lt;li&gt;狐妖小红娘&lt;/li&gt;
 &lt;li&gt;镇魂街&lt;/li&gt;
 &lt;li&gt;尸兄&lt;/li&gt;
@@ -7289,7 +7282,7 @@ git fetch origin # 从远程获取最新代码
 &lt;/div&gt;
 &lt;/details&gt;
 &lt;details&gt;
-&lt;summary&gt;galgame &lt;span class="count"&gt;(22)&lt;/span&gt;&lt;/summary&gt;
+&lt;summary&gt;galgame&lt;/summary&gt;
 &lt;div class="list"&gt;
 &lt;ul&gt;
 &lt;li&gt;可塑性记忆&lt;/li&gt;
@@ -7310,13 +7303,22 @@ git fetch origin # 从远程获取最新代码
 &lt;li&gt;真爱百合&lt;/li&gt;
 &lt;li&gt;变态监狱&lt;/li&gt;
 &lt;li&gt;狐姬零&lt;/li&gt;
-&lt;li&gt;变态监狱&lt;/li&gt;
 &lt;li&gt;君与彼女与彼女之恋&lt;/li&gt;
 &lt;li&gt;为主人献上圣罗的甜蜜侍奉&lt;/li&gt;
 &lt;li&gt;夏日口袋&lt;/li&gt;
 &lt;li&gt;心跳文学部&lt;/li&gt;
 &lt;li&gt;海猫鸣泣之时&lt;/li&gt;
 &lt;li&gt;星空列车与白的旅行&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/details&gt;
+&lt;details&gt;
+&lt;summary&gt;other&lt;/summary&gt;
+&lt;div class="list"&gt;
+&lt;ul&gt;
+&lt;li&gt;底特律&lt;/li&gt;
+&lt;li&gt;挪威的森林&lt;/li&gt;
+&lt;li&gt;龙族&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/div&gt;
 &lt;/details&gt;
